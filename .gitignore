@@ -1,0 +1,12 @@
+_*.html
+build.py
+img/m30.jpg
+img/m90.jpg
+img/m120.jpg
+img/m60.jpg
+img/m145.jpg
+img/marcas.png
+img/v/mc-ciclo5.*
+img/v/ejemplo-ionava-wallet.*
+img/v/natura-revista-motion.*
+.DS_Store
