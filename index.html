@@ -285,6 +285,20 @@ td small{display:block;font-size:12.5px;color:var(--label);font-weight:500}
 .reelia video{width:100%;aspect-ratio:16/9;display:block;background:#000}
 .reelia figcaption{padding:14px 18px;font-size:13.5px;color:#C3D0E4}
 .reelia figcaption b{display:block;color:#fff;font-size:16px;margin-bottom:2px}
+.rates4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.subt{font-size:clamp(24px,2.8vw,32px);font-weight:800;margin-top:44px}
+.totals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
+.tot{background:var(--hero);color:#fff;border-radius:14px;padding:22px 24px;display:grid;grid-template-rows:auto 1fr auto auto;gap:8px}
+.tot .tk{color:var(--green-br)}
+.tot p{font-size:14px;color:#C3D0E4}
+.tot s{color:#8FA1BC;font-size:15px}
+.tot b{font-size:clamp(26px,2.8vw,34px);font-weight:800;color:var(--green-br);font-variant-numeric:tabular-nums}
+.tot--pack{box-shadow:inset 0 0 0 2px var(--green-br)}
+.tot:not(.tot--pack) b{grid-row:4}
+.credits h3 b{color:var(--green-br)}
+@media (max-width:980px){.rates4{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.totals{grid-template-columns:1fr}}
+@media (max-width:560px){.rates4{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -344,72 +358,43 @@ td small{display:block;font-size:12.5px;color:var(--label);font-weight:500}
     <p class="seclabel">03 · Precio</p>
     <h2 class="bigt">Precio <span class="grad">por minuto</span></h2>
     <div class="body-lg"><p>Combinamos IA y animación tradicional según cada escena. Un director revisa cada video de principio a fin.</p></div>
-    <div class="rates rates3">
-      <div class="trait"><span class="tk">Diseño</span><h3 class="rate">USD 300 <small>por minuto</small></h3><p>Guion visual por escena e ilustraciones nuevas que no estén en la librería.</p></div>
-      <div class="trait"><span class="tk">Animación</span><h3 class="rate">USD 500 <small>por minuto</small></h3><p>Animación, transiciones y diseño sonoro con su locución.</p></div>
-      <div class="trait trait--sum"><span class="tk">Diseño + animación</span><h3 class="rate">USD 800 <small>por minuto</small></h3><p>Video completo en inglés, con dos rondas de ajustes.</p></div>
+    <div class="rates rates4">
+      <div class="trait"><span class="tk">Diseño</span><h3 class="rate">USD 300 <small>/ min</small></h3><p>Guion visual por escena e ilustraciones nuevas.</p></div>
+      <div class="trait"><span class="tk">Animación</span><h3 class="rate">USD 500 <small>/ min</small></h3><p>Animación, transiciones y diseño sonoro.</p></div>
+      <div class="trait trait--sum"><span class="tk">Video en inglés</span><h3 class="rate">USD 800 <small>/ min</small></h3><p>Diseño + animación, dos rondas de ajustes.</p></div>
+      <div class="trait"><span class="tk">Adaptación al español</span><h3 class="rate">USD 250 <small>/ min</small></h3><p>Video ajustado a la locución en español, que es más larga.</p></div>
     </div>
-  </div>
-  <div class="wide">
     <div class="tbl-wrap">
       <table>
-        <thead><tr><th>Video</th><th>Duración</th><th>Diseño</th><th>Animación</th><th>Total inglés</th><th>Adaptación al español</th></tr></thead>
+        <thead><tr><th>Video</th><th>Duración</th><th>Diseño</th><th>Animación</th><th>Inglés</th><th>Español</th></tr></thead>
         <tbody>
-          <tr><td>Video 3<small>Why does physical activity matter?</small></td><td>5,5 min</td><td>USD 1.650</td><td>USD 2.750</td><td><b>USD 4.400</b></td><td>USD 500</td></tr>
-          <tr><td>Video 5<small>What's your next step?</small></td><td>4 min</td><td>USD 1.200</td><td>USD 2.000</td><td><b>USD 3.200</b></td><td>USD 320</td></tr>
-          <tr><td>Video 6<small>How much works for me?</small></td><td>2 min</td><td>USD 600</td><td>USD 1.000</td><td><b>USD 1.600</b></td><td>USD 180</td></tr>
+          <tr><td>Video 3<small>Why does physical activity matter?</small></td><td>5,5 min</td><td>USD 1.650</td><td>USD 2.750</td><td><b>USD 4.400</b></td><td>USD 1.750<small>7 min</small></td></tr>
+          <tr><td>Video 5<small>What's your next step?</small></td><td>4 min</td><td>USD 1.200</td><td>USD 2.000</td><td><b>USD 3.200</b></td><td>USD 1.250<small>5 min</small></td></tr>
+          <tr><td>Video 6<small>How much works for me?</small></td><td>2 min</td><td>USD 600</td><td>USD 1.000</td><td><b>USD 1.600</b></td><td>USD 625<small>2,5 min</small></td></tr>
         </tbody>
-        <tfoot><tr><td>Los tres videos</td><td>11,5 min</td><td>USD 3.450</td><td>USD 5.750</td><td>USD 9.200</td><td>USD 1.000</td></tr></tfoot>
+        <tfoot><tr><td>Los tres videos</td><td>11,5 min</td><td>USD 3.450</td><td>USD 5.750</td><td>USD 9.200</td><td>USD 3.625<small>14,5 min</small></td></tr></tfoot>
       </table>
     </div>
-    <p class="tnote">Duración estimada según los guiones; se factura la duración final. Diseño y animación también se pueden contratar por separado.</p>
-    <div class="credits">
-      <span class="tk">Para lo que sigue en 2027</span>
-      <h3>Plan de créditos mensual</h3>
-      <p>Para trabajo continuo, el minuto de animación baja de USD 800 a <b>USD 750</b>.</p>
-      <ul><li>Mínimo 3 meses.</li><li>Desde USD 4.000 al mes.</li><li>Los créditos se usan en cualquier pieza: videos, adaptaciones o gráficas.</li></ul>
-    </div>
-  </div>
-</section>
+    <p class="tnote">Duraciones estimadas según los guiones; se factura la duración final. Diseño y animación también se pueden contratar por separado.</p>
 
-<section class="block block--tint">
-  <div class="wide">
-    <div class="price price--stack">
-      <div>
-        <p class="seclabel">04 · Inversión</p>
-        <h2 class="bigt">Inversión <span class="grad">total</span></h2>
-        <div class="body-lg">
-          <p>Valores para los videos 3, 5 y 6, según quién produce cada idioma.</p>
-        </div>
-      </div>
-      <div class="opts">
-        <div class="calc">
-          <span class="optk">Solo inglés</span>
-          <p class="optd">Samsa produce el inglés y Culture Span hace el español.</p>
-          <div class="rowv total"><span>Total</span><b>USD 9.200</b></div>
-        </div>
-        <div class="calc">
-          <span class="optk">Solo español</span>
-          <p class="optd">Culture Span produce el inglés y Samsa adapta cada video al español apenas está listo.</p>
-          <div class="rowv total"><span>Total</span><b>USD 1.000</b></div>
-        </div>
-        <div class="calc calc--pack">
-          <span class="optk">Inglés y español</span>
-          <p class="optd">Samsa produce los tres videos en los dos idiomas.</p>
-          <div class="rows">
-          <div class="rowv"><span>Por separado</span><b class="strike">USD 10.200</b></div>
-          <div class="rowv"><span>Ahorro</span><b>USD 500</b></div>
-          <div class="rowv total"><span>Total</span><b>USD 9.700</b></div>
-          </div>
-        </div>
-      </div>
+    <h3 class="subt">Inversión total</h3>
+    <div class="totals">
+      <div class="tot"><span class="tk">Solo inglés</span><p>Samsa produce el inglés y Culture Span hace el español.</p><b>USD 9.200</b></div>
+      <div class="tot"><span class="tk">Solo español</span><p>Culture Span produce el inglés y Samsa adapta cada video al español.</p><b>USD 3.625</b></div>
+      <div class="tot tot--pack"><span class="tk">Inglés y español</span><p>Samsa produce los tres videos en los dos idiomas.</p><s>USD 12.825</s><b>USD 12.500</b></div>
+    </div>
+
+    <div class="credits">
+      <span class="tk">Adicional · Plan de créditos mensual</span>
+      <h3>Inglés y español con plan de 3 meses: <b>USD 12.000</b></h3>
+      <p>3 pagos mensuales de USD 4.000 que cubren los tres videos en inglés y en español. Con el plan, el minuto del video en inglés baja de USD 800 a USD 750.</p>
     </div>
   </div>
 </section>
 
 <section class="block">
   <div class="wrap">
-    <p class="seclabel">05 · Cronograma</p>
+    <p class="seclabel">04 · Cronograma</p>
     <h2 class="bigt">Cronograma <span class="grad">de entregas</span></h2>
     <div class="body-lg"><p>Cuatro semanas, todo antes del 29 de enero. El precio incluye el equipo dedicado para cumplir este plazo.</p></div>
     <ol class="tl">
